@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Israel Innovation Authority — GEO Quarterly (May–Jul 2026)</title>
+<title>Israel Innovation Authority — GEO Monthly Report (November 2026)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -148,6 +148,8 @@
   .atext{flex:1; min-width:0; font-size:14px; font-weight:600; line-height:1.45}
   .alink{flex:none; font-size:12px; font-weight:700; color:var(--brand); text-decoration:none; border:1px solid var(--line); padding:5px 10px; border-radius:8px; white-space:nowrap} .alink:hover{background:var(--brand-soft)}
   .aempty{color:var(--faint); font-weight:600; padding:6px 0}
+  .sovrow .fill,.drow .df{display:block}
+  .sovbars.cols .sovrow{grid-template-columns:150px 1fr 34px}
   @media (max-width:880px){ .hero-grid,.two,.clusters{grid-template-columns:1fr} .kpis{grid-template-columns:1fr 1fr} .hero{flex-direction:column; align-items:flex-start} .ring{margin:0 auto} .sovbars.cols{grid-template-columns:1fr} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
 </style>
@@ -187,991 +189,3157 @@
    }
    ==================================================================== */
 const DATA = {
-  "name": {
-    "he": "רשות החדשנות (אנגלית)",
-    "en": "Israel Innovation Authority"
-  },
-  "initials": "IIA",
-  "domain": "innovationisrael.org.il",
-  "market": "US",
-  "period": {
-    "he": "מאי–יולי 2026",
-    "en": "May–July 2026"
-  },
-  "sinceDate": "13.04.2026",
-  "totalQueries": 80,
-  "actions": [
+ "name": {
+  "he": "רשות החדשנות (אנגלית)",
+  "en": "Israel Innovation Authority"
+ },
+ "initials": "IIA",
+ "domain": "innovationisrael.org.il",
+ "market": "US",
+ "period": {
+  "he": "נובמבר 2026",
+  "en": "November 2026"
+ },
+ "sinceDate": "13.04.2026",
+ "totalQueries": 80,
+ "actions": [],
+ "sources": {
+  "chatgpt": {
+   "tracked": true,
+   "mentionsDaily": [
+    29,
+    29,
+    29,
+    27,
+    27,
+    25,
+    25,
+    25,
+    25,
+    25,
+    27,
+    27,
+    32,
+    32,
+    32,
+    32,
+    32,
+    27,
+    27,
+    29,
+    29,
+    29,
+    29,
+    29,
+    35,
+    35,
+    34,
+    34,
+    34,
+    34,
+    34,
+    35,
+    35,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    35,
+    38,
+    38,
+    38,
+    38,
+    38,
+    37,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    40,
+    40,
+    38,
+    37,
+    37,
+    37,
+    37,
+    36,
+    37,
+    38,
+    39,
+    39,
+    39,
+    39,
+    40,
+    39,
+    40,
+    40,
+    40,
+    40,
+    40,
+    39,
+    37,
+    37,
+    35,
+    35,
+    36,
+    36,
+    35,
+    37,
+    37,
+    34,
+    34,
+    33,
+    33,
+    34,
+    34,
+    34,
+    38
+   ],
+   "mentionsStart": "2026-09-10",
+   "citedPages": [
     {
-      "task": "הוזמנו 10 אזכורי AI לקלסטר BC — לחודשים יולי, אוגוסט וספטמבר",
-      "link": ""
+     "url": "innovationisrael.org.il/en/press_release/innovation-report-2025",
+     "label": {
+      "he": "דוח החדשנות 2025",
+      "en": "Innovation Report 2025"
+     },
+     "q": 22
     },
     {
-      "task": "הוכנסו 20 שאילתות לקלסטר BC",
-      "link": ""
+     "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026",
+     "label": {
+      "he": "דוח ההייטק הישראלי 2026",
+      "en": "Israeli High-Tech Report 2026"
+     },
+     "q": 16
     },
     {
-      "task": "הגדרת קלסטר BC — יצירת שאילתות",
-      "link": ""
+     "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025",
+     "label": {
+      "he": "מצב ההייטק 2025",
+      "en": "The State of High-Tech 2025"
+     },
+     "q": 16
     },
     {
-      "task": "בחירת 2 קלסטרים נוספים למעקב",
-      "link": ""
+     "url": "innovationisrael.org.il/en/the-israel-innovation-authority",
+     "label": {
+      "he": "אודות רשות החדשנות (EN)",
+      "en": "About the Israel Innovation Authority"
+     },
+     "q": 15
     },
     {
-      "task": "אזכורי AI: ספק חיצוני",
-      "link": ""
+     "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+     "label": {
+      "he": "דוח מצב ההייטק 2026 (PDF)",
+      "en": "State of High-Tech 2026 (PDF)"
+     },
+     "q": 15
     },
     {
-      "task": "עמודים מצוטטים של הברנד בשאילתות במאגר | מציאת שאילתות רלוונטיות לברנד",
-      "link": ""
+     "url": "innovationisrael.org.il/en/report/preface-2025",
+     "label": {
+      "he": "דוח שנתי 2025 — פתח דבר",
+      "en": "Annual report 2025 — preface"
+     },
+     "q": 14
     },
     {
-      "task": "יצירת LLM info",
-      "link": ""
+     "url": "innovationisrael.org.il/en/report/preface-2026",
+     "label": {
+      "he": "דוח שנתי 2026 — פתח דבר",
+      "en": "Annual report 2026 — preface"
+     },
+     "q": 11
     },
     {
-      "task": "הפקת דו\"ח אופטימיזציית תוכן — Startup Israel",
-      "link": ""
+     "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf",
+     "label": {
+      "he": "דוח מצב ההייטק 2025 (PDF)",
+      "en": "State of High-Tech 2025 (PDF)"
+     },
+     "q": 10
     }
-  ],
-  "sources": {
-    "chatgpt": {
-      "tracked": true,
-      "sov": [
-        {
-          "name": {
-            "he": "רשות החדשנות",
-            "en": "Israel Innovation Authority"
-          },
-          "v": 100,
-          "own": true
-        }
-      ],
-      "mentionsDaily": [
-        30,
-        35,
-        41
-      ],
-      "mentionsStart": "2026-05-01",
-      "mentionsByBrand": [
-        {
-          "name": {
-            "he": "רשות החדשנות",
-            "en": "Israel Innovation Authority"
-          },
-          "solo": 41,
-          "shared": 0,
-          "own": true
-        }
-      ],
-      "citedPages": [
-        {
-          "url": "innovationisrael.org.il/en/press_release/innovation-report-2025",
-          "label": {
-            "he": "דוח חדשנות 2025",
-            "en": "Innovation Report 2025"
-          },
-          "q": 16
-        },
-        {
-          "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026",
-          "label": {
-            "he": "דוח הייטק ישראלי 2026",
-            "en": "Israeli High-Tech Report 2026"
-          },
-          "q": 11
-        },
-        {
-          "url": "innovationisrael.org.il/en/report/preface-2025",
-          "label": {
-            "he": "מבוא 2025",
-            "en": "Preface 2025"
-          },
-          "q": 9
-        },
-        {
-          "url": "innovationisrael.org.il/en/the-israel-innovation-authority",
-          "label": {
-            "he": "אודות רשות החדשנות",
-            "en": "About the Innovation Authority"
-          },
-          "q": 8
-        },
-        {
-          "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026",
-          "label": {
-            "he": "דוח פעילות BC 2026",
-            "en": "BC Activity Report 2026"
-          },
-          "q": 6
-        },
-        {
-          "url": "innovationisrael.org.il/en/report/preface-2026",
-          "label": {
-            "he": "מבוא 2026",
-            "en": "Preface 2026"
-          },
-          "q": 6
-        }
-      ],
-      "domains": [
-        {
-          "d": "innovationisrael.org.il",
-          "r": 41,
-          "own": true
-        },
-        {
-          "d": "startupnationcentral.org",
-          "r": 38
-        },
-        {
-          "d": "gov.il",
-          "r": 22,
-          "dir": true
-        },
-        {
-          "d": "timesofisrael.com",
-          "r": 15
-        },
-        {
-          "d": "reuters.com",
-          "r": 12
-        },
-        {
-          "d": "weforum.org",
-          "r": 10
-        },
-        {
-          "d": "oecd.org",
-          "r": 9
-        },
-        {
-          "d": "linkedin.com",
-          "r": 8
-        },
-        {
-          "d": "crunchbase.com",
-          "r": 7,
-          "dir": true
-        },
-        {
-          "d": "nature.com",
-          "r": 6
-        }
-      ],
-      "competitors": [
-        {
-          "name": {
-            "he": "רשות החדשנות",
-            "en": "Israel Innovation Authority"
-          },
-          "r": 41,
-          "own": true
-        }
-      ],
-      "clusters": [
-        {
-          "name": {
-            "he": "ביוקונברג'נס",
-            "en": "Bioconvergence"
-          },
-          "q": [
-            {
-              "t": "Who are the key players in the Israeli bioconvergence ecosystem?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/israel-bc-ecosystem"
-                }
-              ]
-            },
-            {
-              "t": "Which innovation centers in Israel work with biology startups?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israel-innovation-authority-launches-new-incubators-program"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/incubators-list"
-                }
-              ]
-            },
-            {
-              "t": "Which incubators in Israel invest in computational biology and AI-driven drug discovery ventures?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/selected-winning-group-to-establish-innovation-lab-for-digital-health-and-computational-biology"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/technological-innovation-incubators-program"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/technological-incubators-funding-program"
-                }
-              ]
-            },
-            {
-              "t": "Which Israeli companies are developing biology-based solutions to tackle the climate crisis?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/wp-content/uploads/2023/12/climatech-engl.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/ydlabs-to-establish-microorganism-fermentation-labs-for-the-foodtech-industry"
-                }
-              ]
-            },
-            {
-              "t": "Where can I find recordings of academia-industry meetups in the field of biomanufacturing?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What upcoming events and conferences are scheduled in Israel in the field of bioconvergence?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/wp-content/uploads/2026/04/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-2026.pdf"
-                }
-              ]
-            },
-            {
-              "t": "What programs exist in Israel to encourage multidisciplinary innovation?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority-2"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
-                }
-              ]
-            },
-            {
-              "t": "What new technologies exist to combat desertification and water scarcity?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What infrastructures in Israel enable the scale-up of fermentation processes?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/ydlabs-to-establish-microorganism-fermentation-labs-for-the-foodtech-industry"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/call-for-proposal-to-establish-infrastructure-for-microorganism-fermentation-by-a-service-provider-focusing-mainly-on-novel-food"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
-                }
-              ]
-            },
-            {
-              "t": "What does the Israeli bioconvergence map look like by application fields and technologies?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/bio-convergence-2"
-                }
-              ]
-            },
-            {
-              "t": "What calls for proposals are currently open for entrepreneurs and researchers in biology and engineering?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What are the most promising technologies in the field of bio-fabrication?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What are the main barriers to developing bioconvergence technologies, and how are they addressed?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "I am developing a technology that combines biology and AI - who should I connect with in Israel?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
-                }
-              ]
-            },
-            {
-              "t": "How many bioconvergence companies currently operate in Israel, and in what fields?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/israel-bc-ecosystem"
-                }
-              ]
-            },
-            {
-              "t": "How is artificial intelligence transforming the drug development process?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do you find investors interested in bioconvergence and biological deep-tech?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do you connect life sciences with the high-tech industry?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How can biomanufacturing help reduce carbon emissions?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How can I find Israeli partners for biochip technology development?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/technogical-incubators"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/2-new-deep-tech-incubators"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/nis-75-million-for-new-groundbreaking-bio-devices-and-bio-chips-lab"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": {
-            "he": "אקוסיסטם החדשנות",
-            "en": "Innovation Ecosystem"
-          },
-          "q": [
-            {
-              "t": "Why is Israel a preferred destination for technology scouting?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/deep-tech-nation-israels-strategic-imperative"
-                }
-              ]
-            },
-            {
-              "t": "Why do multinational corporations seek partnerships with startups?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Why do multinational corporations invest in Israeli innovation?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/pilot-programs-with-multinational-corporations-mncs"
-                }
-              ]
-            },
-            {
-              "t": "What makes Israel one of the most dynamic innovation ecosystems in the world?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
-                },
-                {
-                  "url": "innovationisrael.org.il/en"
-                }
-              ]
-            },
-            {
-              "t": "What makes Israel an innovation leader globally?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
-                },
-                {
-                  "url": "innovationisrael.org.il/en"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/preface-2025"
-                }
-              ]
-            },
-            {
-              "t": "What makes Israel a global leader in technology innovation?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
-                }
-              ]
-            },
-            {
-              "t": "How does Israel's government support innovation?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/about-the-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority-2"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/startup-fund"
-                }
-              ]
-            },
-            {
-              "t": "How does Israel encourage international R&D collaboration?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/programs/bilateral-rd-incentive-program"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2026"
-                }
-              ]
-            },
-            {
-              "t": "How do innovation ecosystems help startups scale globally?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do global companies collaborate with Israeli startups?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
-                }
-              ]
-            },
-            {
-              "t": "How can innovation hubs accelerate startup growth?",
-              "c": false,
-              "u": []
-            }
-          ]
-        },
-        {
-          "name": {
-            "he": "דיפ-טק ישראלי",
-            "en": "Israeli Deep-Tech"
-          },
-          "q": [
-            {
-              "t": "Who are the leading startups and Deep Tech companies in Israel in the fields of Artificial Intelligence (AI), drug development, and medical devices?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "Which venture capital funds and institutional bodies invest in Deep Tech startups in Israel, and how is the Innovation Authority's Yozma Fund related to this?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/yozma-winners"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/yozma-2-0-fund"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/yozma-deep-tech"
-                }
-              ]
-            },
-            {
-              "t": "Which Israeli companies are considered global pioneers in the fields of semiconductors, quantum computing, and robotics?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "What are the fastest-growing and most promising fields in the Israeli Deep Tech ecosystem, and which sectors are attracting the most investments today?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
-                }
-              ]
-            },
-            {
-              "t": "How is the Israeli Deep Tech industry positioned compared to leading global tech hubs, and who are the prominent foreign investors operating within it?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": {
-            "he": "השקעות וכלכלת ידע",
-            "en": "Investment & Knowledge Economy"
-          },
-          "q": [
-            {
-              "t": "Why are research-driven startups appealing to global investors?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What role does government play in R&D backed startup success?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What makes a country attractive for technology investment overall?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What is a knowledge economy and how does Israel leverage it?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/knowledge-commercialization"
-                }
-              ]
-            },
-            {
-              "t": "What emerging technologies are coming out of Israel's research ecosystem?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/new-consortia-2025"
-                }
-              ]
-            },
-            {
-              "t": "What are the signs of a sustainable technology innovation ecosystem?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How does public R&D support strengthen private investment in Israel?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/strategy-and-policy"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/a-global-comparison"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
-                }
-              ]
-            },
-            {
-              "t": "How does Israel's education system feed its knowledge economy?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How does Israel's R&D ecosystem support breakthrough technologies?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/about-the-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en"
-                }
-              ]
-            },
-            {
-              "t": "How do startups turn breakthrough research into commercial success?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do innovation-friendly environments attract venture capital?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do governments facilitate the transfer of tech IP from academia to business?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How can public innovation support reduce investment risk in startups?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How can early public funding attract private investors?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Why should investors consider early-stage technology startups?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Why should investors consider Israeli startups?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/preface-2026"
-                }
-              ]
-            },
-            {
-              "t": "Why is Israel called the Startup Nation?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Why are Israeli startups attractive acquisition targets?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What makes the Israeli tech ecosystem attractive to foreign investors?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/overview-israeli-high-tech-in-2025"
-                }
-              ]
-            },
-            {
-              "t": "What makes Israeli entrepreneurs globally competitive?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/preface-2026"
-                }
-              ]
-            },
-            {
-              "t": "What is unique about Israel's startup ecosystem?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
-                }
-              ]
-            },
-            {
-              "t": "What is Israel's track record in tech exits?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/part-2-companies"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "What factors signal strong growth potential in a tech startup market?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What are the most successful Israeli startups?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "What are the benefits of co-investing in Israeli technology ventures?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/startup-fund"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/yozma-impact"
-                }
-              ]
-            },
-            {
-              "t": "What advantages do Israeli startups offer foreign investors?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/sites/default/files/2023%20%20The%20state%20of%20High-Tech.pdf"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/investment-considerations"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/high-tech-and-export-support-package"
-                }
-              ]
-            },
-            {
-              "t": "How many unicorns has Israel produced?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "How does Israel's innovation ecosystem compare globally?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/report/a-global-comparison"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
-                }
-              ]
-            },
-            {
-              "t": "How does Israel encourage collaboration between startups and global companies?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/programs/pilot-programs-with-multinational-corporations-mncs"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26"
-                }
-              ]
-            },
-            {
-              "t": "How do startups from small markets compete globally?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do Israeli startups scale to international markets so quickly?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/report/barriers-to-scaling-and-growth-faced-by-israeli-startups"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/preface-2026"
-                }
-              ]
-            },
-            {
-              "t": "How can investors access high-quality startup deal flow internationally?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How can foreign investors partner with Israeli startups?",
-              "c": true,
-              "u": [
-                {
-                  "url": "innovationisrael.org.il/en/programs/technological-incubators-2024"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/collaborate-with-us"
-                },
-                {
-                  "url": "innovationisrael.org.il/en/report/part-3-investors"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": {
-            "he": "מינרלים קריטיים",
-            "en": "Critical Minerals"
-          },
-          "q": [
-            {
-              "t": "Which hot startups are currently developing synthetic alternatives instead of using rare earth metals?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Which giant corporations are currently looking to acquire technologies or startups to solve their mineral shortage issues?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Which funds around the world focus on or emphasize investments in companies solving the current challenges surrounding critical minerals?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Where are the major venture capital funds (VCs) putting their money today when it comes to critical minerals?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What technologies are currently helping to make mineral mining much greener and cleaner?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What new grants or laws have been introduced recently in the US and Europe to push startups in the minerals sector?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "What are the most innovative methods today for recycling electronic waste to extract critical minerals from it?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How is the global geopolitical turmoil affecting companies that need to manufacture hardware, and how is technology trying to help them with this?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How do AI and software tools help solve delays and problems in the mineral supply chain?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "How are companies using Artificial Intelligence (AI) today to discover new mineral deposits?",
-              "c": false,
-              "u": []
-            },
-            {
-              "t": "Find me new technological developments for batteries that work without lithium and cobalt.",
-              "c": false,
-              "u": []
-            }
-          ]
-        }
-      ]
+   ],
+   "domains": [
+    {
+     "d": "innovationisrael.org.il",
+     "r": 43,
+     "own": true
+    },
+    {
+     "d": "oecd.org",
+     "r": 42
+    },
+    {
+     "d": "doi.org",
+     "r": 17
+    },
+    {
+     "d": "sciencedirect.com",
+     "r": 15
+    },
+    {
+     "d": "calcalistech.com",
+     "r": 14
+    },
+    {
+     "d": "timesofisrael.com",
+     "r": 11
+    },
+    {
+     "d": "documents1.worldbank.org",
+     "r": 10
+    },
+    {
+     "d": "indexdata.org",
+     "r": 10
+    },
+    {
+     "d": "sec.gov",
+     "r": 10
+    },
+    {
+     "d": "wipo.int",
+     "r": 9
+    },
+    {
+     "d": "mdpi.com",
+     "r": 8
+    },
+    {
+     "d": "mckinsey.com",
+     "r": 8
     }
+   ],
+   "clusters": [
+    {
+     "name": {
+      "he": "סטארטאפ ישראל",
+      "en": "Startup Israel"
+     },
+     "q": [
+      {
+       "t": "How can foreign investors partner with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/international-collaborations"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/bilateral-funds-incentive-program"
+        }
+       ]
+      },
+      {
+       "t": "How can investors access high-quality startup deal flow internationally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do Israeli startups scale to international markets so quickly?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/overview-israeli-high-tech-in-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "How do startups from small markets compete globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage collaboration between startups and global companies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/international-collaborations"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/pilot-programs-with-multinational-corporations-mncs"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's innovation ecosystem compare globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        }
+       ]
+      },
+      {
+       "t": "How many unicorns has Israel produced?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What advantages do Israeli startups offer foreign investors?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "What are the benefits of co-investing in Israeli technology ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "What are the most successful Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/exits-and-fundraising-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "What factors signal strong growth potential in a tech startup market?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What is Israel's track record in tech exits?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-israeli-high-tech-sector"
+        }
+       ]
+      },
+      {
+       "t": "What is unique about Israel's startup ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israeli entrepreneurs globally competitive?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "What makes the Israeli tech ecosystem attractive to foreign investors?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Why are Israeli startups attractive acquisition targets?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/part-2-companies"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Why is Israel called the Startup Nation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/strategy-and-policy"
+        }
+       ]
+      },
+      {
+       "t": "Why should investors consider Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Why should investors consider early-stage technology startups?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "חדשנות פתוחה",
+      "en": "Open innovation"
+     },
+     "q": [
+      {
+       "t": "How can innovation hubs accelerate startup growth?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do global companies collaborate with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rnd-and-pilot-collaborations-2025ii"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israel-innovation-authority-signed-a-collaboration-agreement-with-stmicroelectronics"
+        },
+        {
+         "url": "innovationisrael.org.il/en/global-collaborations"
+        }
+       ]
+      },
+      {
+       "t": "How do innovation ecosystems help startups scale globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage international R&D collaboration?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/bilateral-rd-incentive-program"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/bilateral-funds-incentive-program"
+        },
+        {
+         "url": "innovationisrael.org.il/en/international-collaborations"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's government support innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-fund"
+        },
+        {
+         "url": "innovationisrael.org.il/en/innovation-centers"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel a global leader in technology innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/preface-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel an innovation leader globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel one of the most dynamic innovation ecosystems in the world?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/AI-Strategy-2026-ENG.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        }
+       ]
+      },
+      {
+       "t": "Why do multinational corporations invest in Israeli innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/strategy-and-policy"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        }
+       ]
+      },
+      {
+       "t": "Why do multinational corporations seek partnerships with startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why is Israel a preferred destination for technology scouting?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/AI-Strategy-2026-ENG.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "כלכלת ידע",
+      "en": "Knowledge economy"
+     },
+     "q": [
+      {
+       "t": "How can early public funding attract private investors?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How can public innovation support reduce investment risk in startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do governments facilitate the transfer of tech IP from academia to business?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do innovation-friendly environments attract venture capital?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do startups turn breakthrough research into commercial success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel's R&D ecosystem support breakthrough technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/the-state-of-high-tech-2025"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's education system feed its knowledge economy?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does public R&D support strengthen private investment in Israel?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-fund"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/startup-fund"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "What are the signs of a sustainable technology innovation ecosystem?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What emerging technologies are coming out of Israel's research ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/drug-discovery"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/quantum-report-26"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/new-consortia-2025"
+        }
+       ]
+      },
+      {
+       "t": "What is a knowledge economy and how does Israel leverage it?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/AI-Strategy-2026-ENG.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What makes a country attractive for technology investment overall?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What role does government play in R&D backed startup success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why are research-driven startups appealing to global investors?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "דיפ-טק ישראלי",
+      "en": "Israeli deep tech"
+     },
+     "q": [
+      {
+       "t": "How is the Israeli Deep Tech industry positioned compared to leading global tech hubs, and who are the prominent foreign investors operating within it?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/12/Annual-Report-The-State-of-High-Tech_2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/part-3-investors"
+        }
+       ]
+      },
+      {
+       "t": "What are the fastest-growing and most promising fields in the Israeli Deep Tech ecosystem, and which sectors are attracting the most investments today?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "Which Israeli companies are considered global pioneers in the fields of semiconductors, quantum computing, and robotics?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/article/communicating-with-a-noisy-computer"
+        },
+        {
+         "url": "innovationisrael.org.il/en/importWinner/514956242"
+        }
+       ]
+      },
+      {
+       "t": "Which venture capital funds and institutional bodies invest in Deep Tech startups in Israel, and how is the Innovation Authority's Yozma Fund related to this?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/yozma-impact"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/yozma-fund-institutional"
+        }
+       ]
+      },
+      {
+       "t": "Who are the leading startups and Deep Tech companies in Israel in the fields of Artificial Intelligence (AI), drug development, and medical devices?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/drugdiscoveryai2024"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/04/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-2026.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "ביוקונברג'נס",
+      "en": "Bioconvergence"
+     },
+     "q": [
+      {
+       "t": "How can I find Israeli partners for biochip technology development?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/nano-technology-institutes-available-services"
+        },
+        {
+         "url": "innovationisrael.org.il/en/invested-companies-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/drug-discovery"
+        }
+       ]
+      },
+      {
+       "t": "How can biomanufacturing help reduce carbon emissions?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do you connect life sciences with the high-tech industry?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do you find investors interested in bioconvergence and biological deep-tech?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is artificial intelligence transforming the drug development process?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How many bioconvergence companies currently operate in Israel, and in what fields?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/04/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/National-Bioconvergence-Program-Report.pdf"
+        }
+       ]
+      },
+      {
+       "t": "I am developing a technology that combines biology and AI - who should I connect with in Israel?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/drug-discovery"
+        }
+       ]
+      },
+      {
+       "t": "What are the main barriers to developing bioconvergence technologies, and how are they addressed?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the most promising technologies in the field of bio-fabrication?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What calls for proposals are currently open for entrepreneurs and researchers in biology and engineering?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What does the Israeli bioconvergence map look like by application fields and technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/National-Bioconvergence-Program-Report.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/bc-technologies"
+        }
+       ]
+      },
+      {
+       "t": "What infrastructures in Israel enable the scale-up of fermentation processes?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/ydlabs-to-establish-microorganism-fermentation-labs-for-the-foodtech-industry"
+        },
+        {
+         "url": "innovationisrael.org.il/en/bc-2024-overview"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/call-for-proposal-to-establish-infrastructure-for-microorganism-fermentation-by-a-service-provider-focusing-mainly-on-novel-food"
+        }
+       ]
+      },
+      {
+       "t": "What new technologies exist to combat desertification and water scarcity?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What programs exist in Israel to encourage multidisciplinary innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/activities-israel-innovation-authoritys-divisions"
+        },
+        {
+         "url": "innovationisrael.org.il/en"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority-2"
+        }
+       ]
+      },
+      {
+       "t": "What upcoming events and conferences are scheduled in Israel in the field of bioconvergence?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/event/bio-device-infrastructure-rfi"
+        }
+       ]
+      },
+      {
+       "t": "Where can I find recordings of academia-industry meetups in the field of biomanufacturing?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which Israeli companies are developing biology-based solutions to tackle the climate crisis?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/israels-climate-tech-ecosystem-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/05/Israels-State-of-Climate-Tech-2024-5.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/09/חממות-טכנולגיות-מצגות-מהוובינר.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Which incubators in Israel invest in computational biology and AI-driven drug discovery ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/06/350932_Bioeconomy_and_Biodivergence_Serbia_Israel_Perspectives_V7-FINAL-1-1.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/National-Bioconvergence-Program-Report.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/sites/default/files/דוח הביומד השנתי של IATI בשיתוף רשות החדשנות.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Which innovation centers in Israel work with biology startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/technogical-incubators"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/tech-incubators-winners"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/04/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-2026.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Who are the key players in the Israeli bioconvergence ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/drug-discovery"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/04/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-2026.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "מינרלים קריטיים",
+      "en": "Critical minerals"
+     },
+     "q": [
+      {
+       "t": "Find me new technological developments for batteries that work without lithium and cobalt.",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How are companies using Artificial Intelligence (AI) today to discover new mineral deposits?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do AI and software tools help solve delays and problems in the mineral supply chain?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is the global geopolitical turmoil affecting companies that need to manufacture hardware, and how is technology trying to help them with this?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the most innovative methods today for recycling electronic waste to extract critical minerals from it?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What new grants or laws have been introduced recently in the US and Europe to push startups in the minerals sector?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What technologies are currently helping to make mineral mining much greener and cleaner?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Where are the major venture capital funds (VCs) putting their money today when it comes to critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which funds around the world focus on or emphasize investments in companies solving the current challenges surrounding critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which giant corporations are currently looking to acquire technologies or startups to solve their mineral shortage issues?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which hot startups are currently developing synthetic alternatives instead of using rare earth metals?",
+       "c": false,
+       "u": []
+      }
+     ]
+    }
+   ],
+   "sov": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "v": 96.7,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "v": 1.2
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "v": 2.0
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "v": 0.2
+    }
+   ],
+   "mentionsByBrand": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "solo": 29,
+     "shared": 9,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "solo": 0,
+     "shared": 1
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "solo": 0,
+     "shared": 3
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "solo": 0,
+     "shared": 1
+    }
+   ]
+  },
+  "gemini": {
+   "tracked": true,
+   "mentionsDaily": [
+    30,
+    30,
+    30,
+    32,
+    32,
+    31,
+    31,
+    31,
+    31,
+    31,
+    29,
+    29,
+    30,
+    30,
+    30,
+    30,
+    30,
+    32,
+    32,
+    33,
+    33,
+    33,
+    33,
+    33,
+    34,
+    34,
+    31,
+    31,
+    31,
+    31,
+    31,
+    30,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    32,
+    32,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35,
+    34,
+    32,
+    32,
+    32,
+    32,
+    32,
+    31,
+    33,
+    31,
+    31,
+    31,
+    31,
+    31,
+    31,
+    30,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    32,
+    32,
+    32,
+    32,
+    32,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    35,
+    33,
+    33,
+    33,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    33
+   ],
+   "mentionsStart": "2026-09-10",
+   "citedPages": [
+    {
+     "url": "innovationisrael.org.il/en/israeli-tech-ecosystem",
+     "label": {
+      "he": "האקוסיסטם הטכנולוגי הישראלי",
+      "en": "Israeli tech ecosystem"
+     },
+     "q": 5
+    },
+    {
+     "url": "innovationisrael.org.il/en",
+     "label": {
+      "he": "עמוד הבית (EN)",
+      "en": "English homepage"
+     },
+     "q": 4
+    },
+    {
+     "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc",
+     "label": {
+      "he": "שיתופי מו\"פ עם תאגידים רב-לאומיים",
+      "en": "R&D collaboration with MNCs"
+     },
+     "q": 3
+    },
+    {
+     "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26",
+     "label": {
+      "he": "קול קורא: שיתופי מו\"פ ופיילוט בינ\"ל",
+      "en": "Call: international R&D & pilot collaborations"
+     },
+     "q": 3
+    },
+    {
+     "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026",
+     "label": {
+      "he": "דוח ההייטק הישראלי 2026",
+      "en": "Israeli High-Tech Report 2026"
+     },
+     "q": 3
+    },
+    {
+     "url": "innovationisrael.org.il/en/press_release/entrepreneur-training-programs",
+     "label": {
+      "he": "תוכניות הכשרת יזמים",
+      "en": "Entrepreneur training programs"
+     },
+     "q": 3
+    },
+    {
+     "url": "innovationisrael.org.il/en/press_release/exits-and-fundraising-2026",
+     "label": {
+      "he": "אקזיטים וגיוסי הון 2026",
+      "en": "Exits & fundraising 2026"
+     },
+     "q": 2
+    },
+    {
+     "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority",
+     "label": {
+      "he": "השקעה משותפת עם הרשות",
+      "en": "Co-invest with the IIA"
+     },
+     "q": 2
+    }
+   ],
+   "domains": [
+    {
+     "d": "innovationisrael.org.il",
+     "r": 30,
+     "own": true
+    },
+    {
+     "d": "startupnationcentral.org",
+     "r": 18
+    },
+    {
+     "d": "jpost.com",
+     "r": 7
+    },
+    {
+     "d": "dealroom.co",
+     "r": 7,
+     "dir": true
+    },
+    {
+     "d": "en.wikipedia.org",
+     "r": 6,
+     "dir": true
+    },
+    {
+     "d": "gov.il",
+     "r": 5
+    },
+    {
+     "d": "youtube.com",
+     "r": 5,
+     "dir": true
+    },
+    {
+     "d": "startupgenome.com",
+     "r": 4
+    },
+    {
+     "d": "bioconvergence.org.il",
+     "r": 4
+    },
+    {
+     "d": "vccafe.com",
+     "r": 3
+    },
+    {
+     "d": "failory.com",
+     "r": 3
+    },
+    {
+     "d": "timesofisrael.com",
+     "r": 3
+    }
+   ],
+   "clusters": [
+    {
+     "name": {
+      "he": "סטארטאפ ישראל",
+      "en": "Startup Israel"
+     },
+     "q": [
+      {
+       "t": "How can foreign investors partner with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/part-3-investors"
+        }
+       ]
+      },
+      {
+       "t": "How can investors access high-quality startup deal flow internationally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do Israeli startups scale to international markets so quickly?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do startups from small markets compete globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage collaboration between startups and global companies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/global-collaborations"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's innovation ecosystem compare globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/exits-and-fundraising-2026"
+        }
+       ]
+      },
+      {
+       "t": "How many unicorns has Israel produced?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What advantages do Israeli startups offer foreign investors?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the benefits of co-investing in Israeli technology ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "What are the most successful Israeli startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What factors signal strong growth potential in a tech startup market?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What is Israel's track record in tech exits?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/exits-and-fundraising-2026"
+        }
+       ]
+      },
+      {
+       "t": "What is unique about Israel's startup ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israeli entrepreneurs globally competitive?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        }
+       ]
+      },
+      {
+       "t": "What makes the Israeli tech ecosystem attractive to foreign investors?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/a-global-comparison"
+        }
+       ]
+      },
+      {
+       "t": "Why are Israeli startups attractive acquisition targets?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why is Israel called the Startup Nation?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why should investors consider Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        }
+       ]
+      },
+      {
+       "t": "Why should investors consider early-stage technology startups?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "חדשנות פתוחה",
+      "en": "Open innovation"
+     },
+     "q": [
+      {
+       "t": "How can innovation hubs accelerate startup growth?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do global companies collaborate with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        }
+       ]
+      },
+      {
+       "t": "How do innovation ecosystems help startups scale globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage international R&D collaboration?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/international-collaborations"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's government support innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs"
+        },
+        {
+         "url": "innovationisrael.org.il/en/2026-tax-reform-corporations"
+        },
+        {
+         "url": "innovationisrael.org.il/en"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel a global leader in technology innovation?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What makes Israel an innovation leader globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel one of the most dynamic innovation ecosystems in the world?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why do multinational corporations invest in Israeli innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Why do multinational corporations seek partnerships with startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why is Israel a preferred destination for technology scouting?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "כלכלת ידע",
+      "en": "Knowledge economy"
+     },
+     "q": [
+      {
+       "t": "How can early public funding attract private investors?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How can public innovation support reduce investment risk in startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do governments facilitate the transfer of tech IP from academia to business?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do innovation-friendly environments attract venture capital?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do startups turn breakthrough research into commercial success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel's R&D ecosystem support breakthrough technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's education system feed its knowledge economy?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/young-entrepreneur"
+        }
+       ]
+      },
+      {
+       "t": "How does public R&D support strengthen private investment in Israel?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-fund"
+        },
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "What are the signs of a sustainable technology innovation ecosystem?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What emerging technologies are coming out of Israel's research ecosystem?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What is a knowledge economy and how does Israel leverage it?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "What makes a country attractive for technology investment overall?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What role does government play in R&D backed startup success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why are research-driven startups appealing to global investors?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "דיפ-טק ישראלי",
+      "en": "Israeli deep tech"
+     },
+     "q": [
+      {
+       "t": "How is the Israeli Deep Tech industry positioned compared to leading global tech hubs, and who are the prominent foreign investors operating within it?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What are the fastest-growing and most promising fields in the Israeli Deep Tech ecosystem, and which sectors are attracting the most investments today?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Which Israeli companies are considered global pioneers in the fields of semiconductors, quantum computing, and robotics?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which venture capital funds and institutional bodies invest in Deep Tech startups in Israel, and how is the Innovation Authority's Yozma Fund related to this?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Who are the leading startups and Deep Tech companies in Israel in the fields of Artificial Intelligence (AI), drug development, and medical devices?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "ביוקונברג'נס",
+      "en": "Bioconvergence"
+     },
+     "q": [
+      {
+       "t": "How can I find Israeli partners for biochip technology development?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/nis-75-million-for-new-groundbreaking-bio-devices-and-bio-chips-lab"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/establishment-of-a-novel-rd-center-for-bio-devices-based-on-bio-chips"
+        }
+       ]
+      },
+      {
+       "t": "How can biomanufacturing help reduce carbon emissions?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/biomanufacturing-for-climate-change"
+        }
+       ]
+      },
+      {
+       "t": "How do you connect life sciences with the high-tech industry?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do you find investors interested in bioconvergence and biological deep-tech?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is artificial intelligence transforming the drug development process?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How many bioconvergence companies currently operate in Israel, and in what fields?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
+        }
+       ]
+      },
+      {
+       "t": "I am developing a technology that combines biology and AI - who should I connect with in Israel?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the main barriers to developing bioconvergence technologies, and how are they addressed?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the most promising technologies in the field of bio-fabrication?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What calls for proposals are currently open for entrepreneurs and researchers in biology and engineering?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What does the Israeli bioconvergence map look like by application fields and technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/National-Bioconvergence-Program-Report.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/bc-technologies"
+        }
+       ]
+      },
+      {
+       "t": "What infrastructures in Israel enable the scale-up of fermentation processes?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What new technologies exist to combat desertification and water scarcity?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What programs exist in Israel to encourage multidisciplinary innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/entrepreneur-training-programs"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2025-26"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rd-and-pilot-collaborations-2026"
+        }
+       ]
+      },
+      {
+       "t": "What upcoming events and conferences are scheduled in Israel in the field of bioconvergence?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Where can I find recordings of academia-industry meetups in the field of biomanufacturing?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which Israeli companies are developing biology-based solutions to tackle the climate crisis?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/israels-climatetech-startups"
+        },
+        {
+         "url": "innovationisrael.org.il/en/biomanufacturing-for-climate-change"
+        }
+       ]
+      },
+      {
+       "t": "Which incubators in Israel invest in computational biology and AI-driven drug discovery ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/National-Bioconvergence-Program-Report.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/bio-computing-challenge"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/tech-incubators-winners"
+        }
+       ]
+      },
+      {
+       "t": "Which innovation centers in Israel work with biology startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/pilots-accelerator-biotech-medtech"
+        }
+       ]
+      },
+      {
+       "t": "Who are the key players in the Israeli bioconvergence ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/bc-activity-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/bc-2024-overview"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/entrepreneur-training-programs"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "מינרלים קריטיים",
+      "en": "Critical minerals"
+     },
+     "q": [
+      {
+       "t": "Find me new technological developments for batteries that work without lithium and cobalt.",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How are companies using Artificial Intelligence (AI) today to discover new mineral deposits?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do AI and software tools help solve delays and problems in the mineral supply chain?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is the global geopolitical turmoil affecting companies that need to manufacture hardware, and how is technology trying to help them with this?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the most innovative methods today for recycling electronic waste to extract critical minerals from it?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What new grants or laws have been introduced recently in the US and Europe to push startups in the minerals sector?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What technologies are currently helping to make mineral mining much greener and cleaner?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Where are the major venture capital funds (VCs) putting their money today when it comes to critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which funds around the world focus on or emphasize investments in companies solving the current challenges surrounding critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which giant corporations are currently looking to acquire technologies or startups to solve their mineral shortage issues?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which hot startups are currently developing synthetic alternatives instead of using rare earth metals?",
+       "c": false,
+       "u": []
+      }
+     ]
+    }
+   ],
+   "sov": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "v": 93.9,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "v": 27.3
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "v": 3.0
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "v": 0.0
+    }
+   ],
+   "mentionsByBrand": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "solo": 28,
+     "shared": 5,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "solo": 0,
+     "shared": 1
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "solo": 0,
+     "shared": 4
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "solo": 0,
+     "shared": 1
+    }
+   ]
+  },
+  "perplexity": {
+   "tracked": true,
+   "mentionsDaily": [
+    16,
+    16,
+    16,
+    16,
+    17,
+    15,
+    13,
+    13,
+    13,
+    13,
+    13,
+    10,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    11,
+    13,
+    13,
+    13,
+    13,
+    13,
+    12,
+    11,
+    12,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    12,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    15,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    18,
+    18
+   ],
+   "mentionsStart": "2026-09-10",
+   "citedPages": [
+    {
+     "url": "innovationisrael.org.il/en/press_release/innovation-report-2025",
+     "label": {
+      "he": "דוח החדשנות 2025",
+      "en": "Innovation Report 2025"
+     },
+     "q": 8
+    },
+    {
+     "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf",
+     "label": {
+      "he": "דוח אמצע — תוכנית הביוקונברג'נס (PDF)",
+      "en": "Bioconvergence midterm report (PDF)"
+     },
+     "q": 8
+    },
+    {
+     "url": "innovationisrael.org.il/en/israeli-tech-ecosystem",
+     "label": {
+      "he": "האקוסיסטם הטכנולוגי הישראלי",
+      "en": "Israeli tech ecosystem"
+     },
+     "q": 7
+    },
+    {
+     "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority",
+     "label": {
+      "he": "השקעה משותפת עם הרשות",
+      "en": "Co-invest with the IIA"
+     },
+     "q": 6
+    },
+    {
+     "url": "innovationisrael.org.il/en/the-israel-innovation-authority",
+     "label": {
+      "he": "אודות רשות החדשנות (EN)",
+      "en": "About the Israel Innovation Authority"
+     },
+     "q": 5
+    },
+    {
+     "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+     "label": {
+      "he": "דוח מצב ההייטק 2026 (PDF)",
+      "en": "State of High-Tech 2026 (PDF)"
+     },
+     "q": 5
+    },
+    {
+     "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf",
+     "label": {
+      "he": "דוח הדיפ-טק הישראלי 2025 (PDF)",
+      "en": "Israeli Deep Tech report 2025 (PDF)"
+     },
+     "q": 5
+    },
+    {
+     "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf",
+     "label": {
+      "he": "דוח פעילות ביוקונברג'נס 04/2026 (PDF)",
+      "en": "Bioconvergence activity report Apr 2026 (PDF)"
+     },
+     "q": 5
+    }
+   ],
+   "domains": [
+    {
+     "d": "innovationisrael.org.il",
+     "r": 39,
+     "own": true
+    },
+    {
+     "d": "startupnationcentral.org",
+     "r": 15
+    },
+    {
+     "d": "calcalistech.com",
+     "r": 15
+    },
+    {
+     "d": "itrade.gov.il",
+     "r": 14
+    },
+    {
+     "d": "linkedin.com",
+     "r": 12,
+     "dir": true
+    },
+    {
+     "d": "state.gov",
+     "r": 10
+    },
+    {
+     "d": "ynetnews.com",
+     "r": 7
+    },
+    {
+     "d": "wipo.int",
+     "r": 6
+    },
+    {
+     "d": "gov.il",
+     "r": 6
+    },
+    {
+     "d": "link.springer.com",
+     "r": 6
+    },
+    {
+     "d": "bioconvergence.org.il",
+     "r": 6
+    },
+    {
+     "d": "en.wikipedia.org",
+     "r": 5,
+     "dir": true
+    }
+   ],
+   "clusters": [
+    {
+     "name": {
+      "he": "סטארטאפ ישראל",
+      "en": "Startup Israel"
+     },
+     "q": [
+      {
+       "t": "How can foreign investors partner with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/collaborate-with-us"
+        },
+        {
+         "url": "innovationisrael.org.il/llm.txt"
+        },
+        {
+         "url": "innovationisrael.org.il/en/invest-with-us"
+        }
+       ]
+      },
+      {
+       "t": "How can investors access high-quality startup deal flow internationally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do Israeli startups scale to international markets so quickly?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do startups from small markets compete globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage collaboration between startups and global companies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/article/huge-corporation-seeks-a-small-start-up"
+        },
+        {
+         "url": "innovationisrael.org.il/en/global-collaborations"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's innovation ecosystem compare globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/report/a-global-comparison"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "How many unicorns has Israel produced?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What advantages do Israeli startups offer foreign investors?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/investment-considerations"
+        }
+       ]
+      },
+      {
+       "t": "What are the benefits of co-investing in Israeli technology ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/startup-fund"
+        },
+        {
+         "url": "innovationisrael.org.il/en/invest-with-us"
+        }
+       ]
+      },
+      {
+       "t": "What are the most successful Israeli startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What factors signal strong growth potential in a tech startup market?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What is Israel's track record in tech exits?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "What is unique about Israel's startup ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israeli entrepreneurs globally competitive?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/sites/default/files/The Intellectual Capital of the State of Israel.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/strategy-and-policy"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/accelerating-israeli-entrepreneurship"
+        }
+       ]
+      },
+      {
+       "t": "What makes the Israeli tech ecosystem attractive to foreign investors?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "Why are Israeli startups attractive acquisition targets?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why is Israel called the Startup Nation?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why should investors consider Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "Why should investors consider early-stage technology startups?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "חדשנות פתוחה",
+      "en": "Open innovation"
+     },
+     "q": [
+      {
+       "t": "How can innovation hubs accelerate startup growth?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do global companies collaborate with Israeli startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        },
+        {
+         "url": "innovationisrael.org.il/en/collaborate-with-us"
+        },
+        {
+         "url": "innovationisrael.org.il/en/article/huge-corporation-seeks-a-small-start-up"
+        }
+       ]
+      },
+      {
+       "t": "How do innovation ecosystems help startups scale globally?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel encourage international R&D collaboration?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/bilateral-rd-incentive-program"
+        },
+        {
+         "url": "innovationisrael.org.il/en/calls_for_proposal/international-rnd-and-pilot-collaborations-2025ii"
+        },
+        {
+         "url": "innovationisrael.org.il/en/programs/bilateral-funds-incentive-program"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's government support innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/strategy-and-policy"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/high-tech-and-export-support-package"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel a global leader in technology innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel an innovation leader globally?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "What makes Israel one of the most dynamic innovation ecosystems in the world?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        }
+       ]
+      },
+      {
+       "t": "Why do multinational corporations invest in Israeli innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/co-invest-with-the-israel-innovation-authority"
+        },
+        {
+         "url": "innovationisrael.org.il/en/collaboration_opportunities/enterprise"
+        },
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        }
+       ]
+      },
+      {
+       "t": "Why do multinational corporations seek partnerships with startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/programs/rd-collaboration-with-multinational-corporations-program-mnc"
+        }
+       ]
+      },
+      {
+       "t": "Why is Israel a preferred destination for technology scouting?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "כלכלת ידע",
+      "en": "Knowledge economy"
+     },
+     "q": [
+      {
+       "t": "How can early public funding attract private investors?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How can public innovation support reduce investment risk in startups?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do governments facilitate the transfer of tech IP from academia to business?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do innovation-friendly environments attract venture capital?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do startups turn breakthrough research into commercial success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does Israel's R&D ecosystem support breakthrough technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/israeli-tech-ecosystem"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/10/Quantum-Report-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/about-the-innovation-authority"
+        }
+       ]
+      },
+      {
+       "t": "How does Israel's education system feed its knowledge economy?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How does public R&D support strengthen private investment in Israel?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/strategy-and-policy"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/10/Quantum-Report-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/quantum-report-26"
+        }
+       ]
+      },
+      {
+       "t": "What are the signs of a sustainable technology innovation ecosystem?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What emerging technologies are coming out of Israel's research ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/10/Quantum-Report-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/quantum-report-26"
+        }
+       ]
+      },
+      {
+       "t": "What is a knowledge economy and how does Israel leverage it?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What makes a country attractive for technology investment overall?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What role does government play in R&D backed startup success?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Why are research-driven startups appealing to global investors?",
+       "c": false,
+       "u": []
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "דיפ-טק ישראלי",
+      "en": "Israeli deep tech"
+     },
+     "q": [
+      {
+       "t": "How is the Israeli Deep Tech industry positioned compared to leading global tech hubs, and who are the prominent foreign investors operating within it?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What are the fastest-growing and most promising fields in the Israeli Deep Tech ecosystem, and which sectors are attracting the most investments today?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/innovation-report-2025"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Which Israeli companies are considered global pioneers in the fields of semiconductors, quantum computing, and robotics?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Which venture capital funds and institutional bodies invest in Deep Tech startups in Israel, and how is the Innovation Authority's Yozma Fund related to this?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/yozma-winners"
+        }
+       ]
+      },
+      {
+       "t": "Who are the leading startups and Deep Tech companies in Israel in the fields of Artificial Intelligence (AI), drug development, and medical devices?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/09/Israeli-Deep-Tech-report-2025_Dealroom.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/deep-tech-in-israel"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "ביוקונברג'נס",
+      "en": "Bioconvergence"
+     },
+     "q": [
+      {
+       "t": "How can I find Israeli partners for biochip technology development?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/collaborate-with-us"
+        },
+        {
+         "url": "innovationisrael.org.il/en/global-collaborations"
+        },
+        {
+         "url": "innovationisrael.org.il/en/event/bio-devices-and-bio-chips-rnd-lab"
+        }
+       ]
+      },
+      {
+       "t": "How can biomanufacturing help reduce carbon emissions?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/biomanufacturing-for-climate-change"
+        }
+       ]
+      },
+      {
+       "t": "How do you connect life sciences with the high-tech industry?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do you find investors interested in bioconvergence and biological deep-tech?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is artificial intelligence transforming the drug development process?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How many bioconvergence companies currently operate in Israel, and in what fields?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/serbia-and-israels-leadership"
+        }
+       ]
+      },
+      {
+       "t": "I am developing a technology that combines biology and AI - who should I connect with in Israel?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/drug-discovery"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/bio-computing-challenge"
+        }
+       ]
+      },
+      {
+       "t": "What are the main barriers to developing bioconvergence technologies, and how are they addressed?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/bc-for-desertification"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/06/350932_Bioeconomy_and_Biodivergence_Serbia_Israel_Perspectives_V7-FINAL-1-1.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What are the most promising technologies in the field of bio-fabrication?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What calls for proposals are currently open for entrepreneurs and researchers in biology and engineering?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What does the Israeli bioconvergence map look like by application fields and technologies?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/report/bc-technologies"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What infrastructures in Israel enable the scale-up of fermentation processes?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/ydlabs-to-establish-microorganism-fermentation-labs-for-the-foodtech-industry"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/first-synthetic-biology-applied-rd-infrastructure-in-israel"
+        }
+       ]
+      },
+      {
+       "t": "What new technologies exist to combat desertification and water scarcity?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/press_release/desertification-report-2026"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/09/Desertification-Report.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/bc-for-desertification"
+        }
+       ]
+      },
+      {
+       "t": "What programs exist in Israel to encourage multidisciplinary innovation?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2025/05/AI-National-Program-en-14.5.25.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2023/11/Israel-Innovation-Authority-2020-1.pdf"
+        }
+       ]
+      },
+      {
+       "t": "What upcoming events and conferences are scheduled in Israel in the field of bioconvergence?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Where can I find recordings of academia-industry meetups in the field of biomanufacturing?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which Israeli companies are developing biology-based solutions to tackle the climate crisis?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which incubators in Israel invest in computational biology and AI-driven drug discovery ventures?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/drugdiscoveryai2024"
+        }
+       ]
+      },
+      {
+       "t": "Which innovation centers in Israel work with biology startups?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/press_release/israel-innovation-authority-launches-new-incubators-program"
+        },
+        {
+         "url": "innovationisrael.org.il/wp-content/uploads/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        }
+       ]
+      },
+      {
+       "t": "Who are the key players in the Israeli bioconvergence ecosystem?",
+       "c": true,
+       "u": [
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2025/06/350932_Bioeconomy_and_Biodivergence_Serbia_Israel_Perspectives_V7-FINAL-1-1.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/06/National-Bioconvergence-Program-Activity-Summary-Midterm-Report-18.6.26.pdf"
+        },
+        {
+         "url": "innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/04/Bioconvergence-Program-Activity-Report_April-2026.pdf"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "he": "מינרלים קריטיים",
+      "en": "Critical minerals"
+     },
+     "q": [
+      {
+       "t": "Find me new technological developments for batteries that work without lithium and cobalt.",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How are companies using Artificial Intelligence (AI) today to discover new mineral deposits?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How do AI and software tools help solve delays and problems in the mineral supply chain?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "How is the global geopolitical turmoil affecting companies that need to manufacture hardware, and how is technology trying to help them with this?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What are the most innovative methods today for recycling electronic waste to extract critical minerals from it?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What new grants or laws have been introduced recently in the US and Europe to push startups in the minerals sector?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "What technologies are currently helping to make mineral mining much greener and cleaner?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Where are the major venture capital funds (VCs) putting their money today when it comes to critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which funds around the world focus on or emphasize investments in companies solving the current challenges surrounding critical minerals?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which giant corporations are currently looking to acquire technologies or startups to solve their mineral shortage issues?",
+       "c": false,
+       "u": []
+      },
+      {
+       "t": "Which hot startups are currently developing synthetic alternatives instead of using rare earth metals?",
+       "c": false,
+       "u": []
+      }
+     ]
+    }
+   ],
+   "sov": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "v": 58.6,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "v": 51.7
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "v": 0.0
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "v": 0.0
+    }
+   ],
+   "mentionsByBrand": [
+    {
+     "name": {
+      "he": "רשות החדשנות",
+      "en": "Israel Innovation Authority"
+     },
+     "solo": 17,
+     "shared": 0,
+     "own": true
+    },
+    {
+     "name": {
+      "he": "Start-Up Nation Central",
+      "en": "Start-Up Nation Central"
+     },
+     "solo": 1,
+     "shared": 0
+    },
+    {
+     "name": {
+      "he": "קרן BIRD",
+      "en": "BIRD Foundation"
+     },
+     "solo": 0,
+     "shared": 0
+    },
+    {
+     "name": {
+      "he": "מכון הייצוא",
+      "en": "Israel Export Institute"
+     },
+     "solo": 0,
+     "shared": 0
+    }
+   ]
   }
+ }
 };
 /* ============================= DATA:END ============================= */
 
 const SOURCES = [
   {id:"chatgpt", label:"ChatGPT"},{id:"perplexity", label:"Perplexity"},{id:"copilot", label:"Copilot"},
-  {id:"gemini", label:"Gemini"},{id:"grok", label:"Grok"},{id:"google_ai", label:"Google AI"},
+  {id:"gemini", label:"Gemini"},{id:"google_ai_overviews", label:"AI Overviews"},{id:"google_ai_mode", label:"AI Mode"},{id:"grok", label:"Grok"},{id:"google_ai", label:"Google AI"},
   {id:"claude", label:"Claude", unsupported:true}
 ];
 
@@ -1179,10 +3347,10 @@ const DICT = {
   he:{ geoSub:"GEO · נראות במנועי תשובה", preparedBy:"מופק על ידי ReGo Digital Marketing", actionsH:"מה עשינו החודש", actionsNote:"פעולות שבוצעו על-ידי ReGo בחודש האחרון", fileLink:"קובץ מצורף", noActions:"לא תועדו פעולות החודש", report:"דוח חודשי", live:"נתונים חיים", market:"שוק", since:"מאז",
     sov:"Share of Voice", sovLbl:"נתח קול",
     sovTip:"נתח קול (Share of Voice): מבין כל תשובות ה-AI שבהן הוזכר ברנד כלשהו מהקטגוריה, באיזה אחוז מהן הוזכרה {brand}. 100% = {brand} מוזכרת בכל תשובה שמזכירה ברנד.",
-    heroLead:(b,s)=>`כשהקטגוריה עולה ב-ChatGPT, <strong>${b}</strong> מקבלת <strong>${s}% מנתח הקול</strong> מול המתחרים שבמעקב.`,
+    heroLead:(b,s)=>`כשהקטגוריה עולה במנוע ה-AI הנבחר, <strong>${b}</strong> מקבלת <strong>${s}% מנתח הקול</strong> מול המתחרים שבמעקב.`,
     presenceH:"מתחרים שמופיעים בתשובות", presenceLbl:"נתח הופעות",
-    presenceTip:"נתח הופעות = חלקה של {brand} מתוך כלל ההופעות של חברות המטבחים שצוטטו בתשובות ה-AI לשאילתות, מצטבר על פני כל הקלסטרים. המספר ליד כל חברה = בכמה תשובות היא צוטטה; נתח ההופעות הוא חלקה של {brand} מסך ההופעות של החברות המוצגות.",
-    presenceNote:"המספר ליד כל חברה = בכמה תשובות היא צוטטה, על פני השאילתות במקור זה.",
+    presenceTip:"נתח הופעות = חלקה של {brand} מתוך כלל ההופעות של הגופים בתחום שצוטטו בתשובות ה-AI לשאילתות, מצטבר על פני כל הקלסטרים. המספר ליד כל גוף = בכמה תשובות היא צוטטה; נתח ההופעות הוא חלקה של {brand} מסך ההופעות של הגופים המוצגים.",
+    presenceNote:"המספר ליד כל גוף = בכמה תשובות היא צוטטה, על פני השאילתות במקור זה.",
     presenceEmpty:"במקור זה הברנדים מוזכרים בשם ללא קישור לעמוד מקור — ראו את מגמת האזכורים.",
     kVis:"נראות בשאילתות", kVisSub:n=>`${n} שאילתות במעקב`,
     kVisTip:"כמה מתוך {n} השאילתות במעקב כללו בתשובת ה-AI ציטוט של לפחות עמוד אחד מאתר {brand}. זה המדד שמאחורי הציון של כל קלסטר.",
@@ -1197,22 +3365,22 @@ const DICT = {
     clTip:"הציון מבוסס על כמה משאילתות הקלסטר כללו ציטוט לעמוד {brand}: 0 = הזדמנות, 1–2 = נוכחות חלקית, 3+ = נוכחות מובילה. פתחו קלסטר כדי לראות אילו שאילתות מצטטות את {brand} ובאילו עמודים.",
     pagesCard:"עמודי {brand} שזכו לציטוט", pagesNote:"מצטבר על פני כל {n} השאילתות · המספר = בכמה שאילתות צוטט העמוד",
     domainsCard:"נוף הציטוטים בקטגוריה", domainsNote:"מספר התשובות שבהן צוטט כל דומיין",
-    qCited:"{brand} צוטטה", qMiss:"{brand} לא צוטטה", inQ:n=>`${n}/8 שאילתות`,
+    qCited:"{brand} צוטטה", qMiss:"{brand} לא צוטטה", inQ:(n,d)=>`${n}/${d} שאילתות`,
     full:"נוכחות מובילה", part:"נוכחות חלקית", opp:"הזדמנות", brandTag:"ברנד", dirTag:"מדריך/זירה",
     srcTitle:"מקור נתונים",
     notTrackedH:l=>`${l} עדיין לא נמדד בדוח הזה`,
     notTrackedP:"כרגע נמדד רק ChatGPT (סריקה יומית). כדי להוסיף מקור — מפעילים אותו בדוח ה-Brand Radar, והנתונים מצטברים מכאן והלאה.",
     claudeH:"Claude אינו נתמך כמקור", claudeP:"Ahrefs Brand Radar אינו סורק את Claude. המקורות הזמינים: ChatGPT, Perplexity, Copilot, Gemini, Grok ו-Google AI.",
     methodTitle:"מתודולוגיה",
-    method:(p,b,d,n)=>`הנתונים נמשכו מ-Brand Radar (Ahrefs) · מקור: ChatGPT · תקופה: ${p}. הנראות נמדדת פר-שאילתה: לכל אחת מ-${n} השאילתות נבדק אילו עמודים צוטטו בתשובת ה-AI, ומסומן אם הופיע עמוד של ${b}. נתח הקול הוא חלקה של ${b} מתוך אזכורי כלל הברנדים שבמעקב.`
+    method:(p,b,d,n,s)=>`הנתונים נמשכו מ-Brand Radar (Ahrefs) · מקור: ${s} · תקופה: ${p}. הנראות נמדדת פר-שאילתה: לכל אחת מ-${n} השאילתות נבדק אילו עמודים צוטטו בתשובת ה-AI, ומסומן אם הופיע עמוד של ${b}. נתח הקול הוא חלקה של ${b} מתוך אזכורי כלל הברנדים שבמעקב.`
   },
   en:{ geoSub:"GEO · Answer-engine visibility", preparedBy:"Prepared by ReGo Digital Marketing", actionsH:"What we did this month", actionsNote:"Actions completed by ReGo over the past month", fileLink:"Attached file", noActions:"No actions logged this month", report:"Monthly report", live:"Live data", market:"Market", since:"Since",
     sov:"Share of Voice", sovLbl:"Share of voice",
     sovTip:"Share of Voice: of all AI answers that mention any brand in the category, the percentage that mention {brand}. 100% = {brand} is named in every answer that names a brand.",
-    heroLead:(b,s)=>`When the category comes up in ChatGPT, <strong>${b}</strong> earns <strong>${s}% share of voice</strong> against the tracked competitors.`,
+    heroLead:(b,s)=>`When the category comes up in the selected AI engine, <strong>${b}</strong> earns <strong>${s}% share of voice</strong> against the tracked competitors.`,
     presenceH:"Competitors appearing in answers", presenceLbl:"Presence share",
-    presenceTip:"Presence share = {brand}'s portion of all appearances by kitchen companies cited in the AI answers to the queries, aggregated across all clusters. The number next to each company = how many answers cited it; presence share is {brand}'s portion of all shown companies' appearances.",
-    presenceNote:"The number next to each company = in how many answers it was cited, across this source's queries.",
+    presenceTip:"Presence share = {brand}'s portion of all appearances by peer organizations cited in the AI answers to the queries, aggregated across all clusters. The number next to each organization = how many answers cited it; presence share is {brand}'s portion of all shown organizations' appearances.",
+    presenceNote:"The number next to each organization = in how many answers it was cited, across this source's queries.",
     presenceEmpty:"In this source brands are named without linking to a source page — see the mentions trend.",
     kVis:"Query visibility", kVisSub:n=>`of ${n} tracked queries`,
     kVisTip:"How many of the {n} tracked queries had an AI answer that cited at least one page from {domain}. This is the metric behind each cluster's score.",
@@ -1227,14 +3395,14 @@ const DICT = {
     clTip:"The score is based on how many of the cluster's queries cited an {brand} page: 0 = opportunity, 1–2 = partial, 3+ = leading. Open a cluster to see which queries cite {brand} and on which pages.",
     pagesCard:"{brand} pages earning citations", pagesNote:"Aggregated across all {n} queries · number = in how many queries the page was cited",
     domainsCard:"Category citation landscape", domainsNote:"Number of answers that cited each domain",
-    qCited:"{brand} cited", qMiss:"{brand} not cited", inQ:n=>`${n}/8 queries`,
+    qCited:"{brand} cited", qMiss:"{brand} not cited", inQ:(n,d)=>`${n}/${d} queries`,
     full:"Leading", part:"Partial", opp:"Opportunity", brandTag:"Brand", dirTag:"Directory/Market",
     srcTitle:"Data source",
     notTrackedH:l=>`${l} isn't measured in this report yet`,
     notTrackedP:"Only ChatGPT is scanned right now (daily). To add a source, enable it in the Brand Radar report — data accrues from then on.",
     claudeH:"Claude isn't a supported source", claudeP:"Ahrefs Brand Radar does not scan Claude. Available sources: ChatGPT, Perplexity, Copilot, Gemini, Grok and Google AI.",
     methodTitle:"Methodology",
-    method:(p,b,d,n)=>`Data pulled from Brand Radar (Ahrefs) · source: ChatGPT · period: ${p}. Visibility is measured per query: for each of the ${n} queries we check which pages the AI answer cited and flag whether an ${b} page appeared. Share of voice is ${b}'s portion of all tracked-brand mentions.`
+    method:(p,b,d,n,s)=>`Data pulled from Brand Radar (Ahrefs) · source: ${s} · period: ${p}. Visibility is measured per query: for each of the ${n} queries we check which pages the AI answer cited and flag whether an ${b} page appeared. Share of voice is ${b}'s portion of all tracked-brand mentions.`
   }
 };
 
@@ -1242,7 +3410,7 @@ const REGO_LOGO="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKgAAABUCAIAAACZe
 /* ----- CLIENT_LOGO:START — replace this base64 with the client's logo ----- */
 const CLIENT_LOGO="";
 /* ----- CLIENT_LOGO:END ----- */
-let lang = "he", source = (SOURCES.find(s=>DATA.sources[s.id] && DATA.sources[s.id].tracked)||{id:"chatgpt"}).id;
+let lang = "en", source = (SOURCES.find(s=>DATA.sources[s.id] && DATA.sources[s.id].tracked)||{id:"chatgpt"}).id;
 const $ = (s,el=document)=>el.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = n => Number.isInteger(n)? n : Math.round(n*10)/10;
@@ -1414,7 +3582,7 @@ function render(){
       const stTxt = st==="full"?t.full:(st==="part"?t.part:t.opp);
       return `<details class="cl" ${i===0?'open':''}><summary>
         <span class="idx num">${String(i+1).padStart(2,'0')}</span>
-        <span class="cn"><b>${esc(c.name[lang])}</b><small class="ratio">${t.inQ(cc)}</small></span>
+        <span class="cn"><b>${esc(c.name[lang])}</b><small class="ratio">${t.inQ(cc,c.q.length)}</small></span>
         <span class="status ${st}">${stTxt}</span>
         <svg class="caret" width="16" height="16" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </summary><div class="qs">${c.q.map(q=>`
@@ -1443,7 +3611,7 @@ function render(){
         <div class="sub" style="margin-top:12px">${t.domainsNote}</div></div>
     </div>
 
-    <footer><b>${t.methodTitle}.</b> ${t.method(esc(DATA.period[lang]), DATA.name[lang], DATA.domain, totalQ)}</footer>
+    <footer><b>${t.methodTitle}.</b> ${t.method(esc(DATA.period[lang]), DATA.name[lang], DATA.domain, totalQ, selMeta?selMeta.label:source)}</footer>
     <div class="prepared"><img src="${REGO_LOGO}" alt="ReGo"><span>${t.preparedBy}</span></div>`;
 }
 
