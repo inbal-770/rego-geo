@@ -152,6 +152,19 @@
   .sovbars.cols .sovrow{grid-template-columns:150px 1fr 34px}
   @media (max-width:880px){ .hero-grid,.two,.clusters{grid-template-columns:1fr} .kpis{grid-template-columns:1fr 1fr} .hero{flex-direction:column; align-items:flex-start} .ring{margin:0 auto} .sovbars.cols{grid-template-columns:1fr} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+  /* traffic by country */
+  .tfbar{display:flex; gap:8px 18px; flex-wrap:wrap; margin-bottom:16px}
+  .tfgrp{display:flex; gap:6px; flex-wrap:wrap}
+  .tfsum{display:flex; gap:30px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:14px; border-bottom:1px solid var(--line)}
+  .tfsum div{display:flex; flex-direction:column; gap:3px} .tfsum b{font-family:"Sora",sans-serif; font-size:24px; font-weight:800; line-height:1} .tfsum span{font-size:12px; font-weight:600; color:var(--muted)}
+  .tfrow{display:grid; grid-template-columns:minmax(110px,190px) 1fr 62px 62px 78px; align-items:center; gap:10px; padding:9px 0; border-top:1px solid var(--line); font-size:13.5px}
+  .tfrow.nocl{grid-template-columns:minmax(110px,190px) 1fr 62px 78px}
+  .tfrow.hd{border-top:0; font-size:11.5px; font-weight:700; color:var(--faint); padding-top:0}
+  .tfrow .n{font-weight:700; overflow:hidden; text-overflow:ellipsis} .tfrow .b{height:9px; background:#F1EFE9; border-radius:999px; overflow:hidden}
+  .tfrow .b i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+  .tfrow .v{text-align:end; font-weight:700; direction:ltr} .tfrow .up{color:var(--pos)} .tfrow .dn2{color:var(--neg)} .tfrow .z{color:var(--faint)}
+  .tfmore{margin-top:14px}
+  @media (max-width:600px){ .tfrow{grid-template-columns:92px 1fr 46px 50px 58px; gap:7px; font-size:12.5px} .tfrow.nocl{grid-template-columns:92px 1fr 50px 58px} }
 </style>
 </head>
 <body>
@@ -202,7 +215,29 @@ const DATA = {
  },
  "sinceDate": "13.04.2026",
  "totalQueries": 80,
- "actions": [],
+ "actions": [
+ {
+  "task": {
+   "he": "עמוד הבית באנגלית: אפיון מלא הכולל טקסטים, שאלות נפוצות ונתונים מובנים, ותוכנית לעמוד חדש על תחום ה-AI בישראל",
+   "en": "English homepage: full brief with copy, FAQs and structured data, plus a plan for a new page on Israel's AI ecosystem"
+  },
+  "link": ""
+ },
+ {
+  "task": {
+   "he": "Israeli Tech Ecosystem: אפיון להרחבת העמוד לעמוד מקיף, עם חברות ישראליות לפי סקטור, המצאות ישראליות, נתונים רשמיים ו-7 שאלות נפוצות",
+   "en": "Israeli Tech Ecosystem: brief to expand the page into a full guide, with Israeli companies by sector, key inventions, official data and 7 FAQs"
+  },
+  "link": ""
+ },
+ {
+  "task": {
+   "he": "דוח FoodTech וחלבון אלטרנטיבי: אפיון להפיכת ההודעה לעיתונות לעמוד שעונה על השאלה What is FoodTech, עם הגדרות, נתונים ושאלות נפוצות",
+   "en": "FoodTech & Alternative Protein report: brief to turn the press release into a page that answers \"What is FoodTech\", with definitions, data and FAQs"
+  },
+  "link": ""
+ }
+],
  "sources": {
   "chatgpt": {
    "tracked": true,
@@ -3460,7 +3495,52 @@ function srcBar(t){
   </div></div>`;
 }
 
-function render(){
+
+/* ===== Traffic by country (Google Search Console via Ahrefs) ===== */
+const TRAFFIC={"en":{"ytd":{"t":11441,"p":9088,"rows":[["il",5988,4135],["us",1189,1032],["in",594,497],["de",300,221],["gb",270,255],["fr",223,131],["ca",166,146],["jp",123,115],["sg",120,97],["nl",119,90],["it",118,120],["kr",94,156],["br",92,83],["au",89,70],["es",84,83],["ch",83,67],["tw",81,130],["tr",73,49],["pl",65,54],["ru",59,49],["id",55,23],["be",51,51],["cn",44,26],["gr",44,34],["ar",43,58],["hk",43,62],["vn",42,47],["co",41,22],["ph",41,41],["bd",35,28],["cz",35,28],["ke",34,16],["ps",32,29],["my",31,25],["th",31,46],["ua",31,34],["ae",30,61],["mx",30,29],["pk",30,39],["pt",30,29],["at",28,43],["dk",28,25],["eg",27,21],["se",27,47],["jo",26,9],["fi",25,29],["za",25,30],["ng",24,12],["hu",22,15],["ie",22,10],["ir",22,26],["nz",18,24],["ro",17,29],["bg",16,11],["cy",16,20],["sa",16,19],["am",15,10],["az",15,12],["iq",14,18],["kz",14,10],["no",14,11],["ge",13,12],["lv",13,4],["sk",13,4],["lt",11,24],["qa",11,9],["cl",10,18],["hr",10,11],["lu",10,4],["rs",10,11],["al",9,3],["lk",9,3],["np",9,4],["si",9,9],["so",9,2],["uz",9,8],["ec",8,1],["ma",8,20],["pe",8,4],["et",7,12],["rw",7,5],["ug",7,8],["dz",6,12],["mu",6,4],["uy",6,5],["lb",5,5],["mk",5,1],["pa",5,4],["tz",5,9],["by",4,14],["cr",4,4],["me",4,4],["pr",4,1],["bs",3,0],["bt",3,1],["cv",3,0],["fj",3,0],["gh",3,9],["gt",3,3],["md",3,1],["mt",3,1],["tn",3,3],["ve",3,0],["zm",3,0],["ad",2,11],["bo",2,7],["bw",2,2],["gn",2,0],["kh",2,5],["kw",2,10],["mm",2,1],["pg",2,2],["sy",2,1],["ye",2,2],["af",1,0],["ag",1,0],["ao",1,1],["ba",1,2],["cd",1,1],["ci",1,0],["cm",1,0],["do",1,3],["fo",1,2],["gm",1,0],["is",1,1],["je",1,0],["mg",1,0],["mr",1,0],["mw",1,0],["om",1,1],["sc",1,0],["sv",1,1],["tl",1,0],["tm",1,0]]},"oct":{"t":565,"p":599,"rows":[["il",274,235],["us",65,101],["in",39,46],["de",26,14],["ca",13,13],["gb",10,14],["fr",8,4],["eg",7,0],["tw",7,5],["it",6,10],["tr",6,1],["ke",5,2],["my",5,1],["ph",5,3],["pt",5,4],["sg",5,3],["ch",4,2],["pl",4,2],["ae",3,2],["be",3,5],["br",3,9],["es",3,3],["gr",3,5],["id",3,1],["kr",3,9],["nl",3,3],["rs",3,5],["ar",2,3],["at",2,5],["au",2,7],["bd",2,1],["co",2,1],["ge",2,3],["ie",2,0],["ir",2,5],["sk",2,0],["ug",2,0],["vn",2,6],["am",1,3],["az",1,0],["bg",1,0],["bo",1,0],["cz",1,3],["dk",1,1],["dz",1,1],["hr",1,0],["hu",1,2],["iq",1,0],["jp",1,6],["kz",1,0],["lu",1,0],["ng",1,0],["np",1,1],["pe",1,0],["pk",1,2],["ro",1,5],["ru",1,7],["rw",1,0],["so",1,1],["tm",1,0]]}},"he":{"ytd":{"t":63794,"p":89456,"rows":[["il",60606,83679],["us",639,856],["ps",301,388],["gb",208,284],["de",168,383],["it",134,433],["fr",113,253],["es",110,356],["nl",108,233],["gr",99,308],["jo",99,41],["ca",83,90],["th",81,114],["be",67,165],["cy",60,65],["ch",49,74],["au",46,34],["hu",41,50],["in",34,80],["jp",33,39],["pt",32,137],["at",25,77],["bg",25,44],["cn",25,17],["pl",25,61],["ro",23,46],["cz",22,50],["ar",21,15],["sg",18,26],["ae",17,45],["eg",17,24],["fi",17,83],["ge",17,15],["mx",16,16],["dk",15,86],["se",15,61],["vn",15,19],["am",14,2],["ie",14,38],["rs",14,26],["tr",14,59],["ma",13,9],["sk",12,13],["co",11,5],["hk",11,16],["lb",11,16],["mt",11,1],["ir",10,10],["lt",10,26],["lv",10,10],["pk",10,32],["tw",10,11],["az",9,2],["br",9,29],["cr",9,7],["lk",9,2],["ru",9,21],["kr",8,22],["no",8,73],["my",7,2],["cl",6,1],["ee",6,11],["id",6,13],["me",6,8],["et",5,1],["ph",5,11],["dz",4,10],["ec",4,1],["hr",4,18],["mk",4,11],["pe",4,1],["sy",4,2],["tn",4,9],["za",4,12],["al",3,21],["bd",3,7],["kz",3,0],["lu",3,19],["md",3,0],["nz",3,11],["qa",3,2],["ua",3,15],["ke",2,3],["mr",2,0],["ng",2,1],["pa",2,3],["rw",2,0],["si",2,25],["so",2,0],["vu",2,0],["bh",1,0],["by",1,2],["cd",1,0],["gg",1,0],["iq",1,7],["is",1,1],["kg",1,0],["la",1,0],["mg",1,0],["mu",1,3],["mw",1,0],["ni",1,0],["np",1,1],["pw",1,0],["py",1,0],["sa",1,6],["sm",1,0],["tz",1,2],["uy",1,3],["zm",1,0],["zw",1,0]]},"oct":{"t":4792,"p":4078,"rows":[["il",4543,3866],["us",63,42],["ps",24,28],["de",18,12],["ca",12,3],["fr",12,6],["gb",11,11],["es",9,4],["gr",8,15],["it",7,8],["be",6,4],["jp",6,2],["nl",6,6],["th",5,5],["cy",4,4],["hu",4,4],["pt",4,5],["at",3,2],["au",3,1],["in",3,2],["ma",3,0],["me",3,0],["am",2,0],["ch",2,1],["lt",2,1],["mk",2,1],["pl",2,1],["ro",2,4],["al",1,1],["cr",1,0],["cz",1,0],["dk",1,6],["ee",1,0],["eg",1,0],["fi",1,0],["hr",1,0],["ie",1,1],["iq",1,0],["ir",1,0],["is",1,0],["jo",1,2],["kr",1,1],["md",1,0],["mt",1,0],["pa",1,1],["ru",1,0],["sg",1,1],["sk",1,0],["sm",1,0],["tz",1,0],["vn",1,0]]}},"all":{"ytd":{"t":257017,"p":308592,"rows":[["il",219896,263440],["us",7311,6912],["in",3281,2916],["gb",1995,2449],["de",1895,2614],["fr",1279,1736],["ps",1148,1235],["ca",1086,1048],["it",963,2129],["nl",850,1281],["es",820,2008],["jp",813,868],["ch",632,650],["au",619,541],["sg",603,633],["kr",598,734],["tw",536,534],["gr",509,1274],["jo",478,166],["be",442,818],["pl",412,646],["th",412,457],["br",395,385],["cn",354,307],["tr",346,545],["ph",330,229],["ru",322,407],["vn",305,313],["hk",303,423],["at",277,563],["hu",275,259],["pt",266,680],["eg",258,251],["cz",255,347],["ng",252,234],["id",230,196],["ae",220,301],["ar",213,223],["ir",207,346],["cy",203,340],["mx",201,219],["fi",194,439],["ro",187,300],["ua",181,216],["ie",176,300],["pk",175,223],["se",174,421],["dk",171,362],["za",160,177],["co",152,117],["my",150,147],["bd",148,128],["bg",141,162],["ke",136,119],["ma",116,141],["ge",109,97],["sa",106,143],["lt",102,182],["tg",102,186],["no",96,363],["nz",95,127],["et",94,51],["rs",89,151],["sk",89,82],["az",82,69],["lb",82,95],["pe",80,56],["kz",77,47],["am",76,68],["lk",76,44],["cl",69,96],["hr",68,100],["cr",58,44],["si",54,92],["lv",49,68],["ug",48,43],["iq",47,52],["qa",46,46],["gh",45,51],["ec",42,20],["so",42,7],["dz",41,60],["lu",41,77],["uz",41,33],["al",39,66],["by",39,54],["ee",39,77],["tz",34,44],["mk",32,35],["mt",29,30],["tn",29,60],["me",28,46],["uy",28,22],["ci",26,27],["np",25,26],["mu",24,26],["pa",24,38],["md",23,32],["sy",22,9],["ye",22,17],["kh",21,29],["sn",21,22],["rw",19,22],["ve",19,5],["zw",18,11],["is",16,18],["bh",15,30],["gt",15,16],["bj",13,15],["pr",13,11],["bo",12,20],["kw",12,28],["do",11,16],["om",11,21],["sv",11,3],["mm",10,6],["zm",10,4],["ba",9,21],["bf",9,10],["bw",8,5],["cm",8,8],["py",8,9],["bs",7,1],["hn",7,1],["kg",7,5],["mg",7,13],["ad",6,15],["bt",6,7],["fj",6,3],["jm",6,2],["ly",6,8],["mn",6,9],["na",6,3],["cd",5,5],["cv",5,0],["mr",5,1],["tm",5,2],["gy",4,5],["mw",4,2],["pg",4,6],["vu",4,0],["ag",3,2],["gg",3,1],["gi",3,3],["im",3,7],["li",3,6],["ni",3,2],["sz",3,0],["tt",3,12],["af",2,1],["fo",2,6],["gm",2,2],["gn",2,1],["la",2,3],["mz",2,0],["sc",2,2],["ao",1,6],["aw",1,2],["bi",1,2],["dj",1,1],["ga",1,0],["gu",1,0],["je",1,2],["kn",1,1],["ky",1,2],["lc",1,0],["lr",1,4],["ls",1,2],["ml",1,2],["mq",1,0],["mv",1,1],["pw",1,0],["re",1,4],["sl",1,1],["sm",1,3],["td",1,0],["tj",1,2],["tl",1,0],["vc",1,2],["vg",1,0]]},"oct":{"t":18374,"p":21191,"rows":[["il",15947,17655],["us",513,691],["in",254,240],["de",145,159],["gb",105,169],["ps",85,105],["fr",84,104],["ca",76,99],["it",66,127],["jp",59,107],["es",51,88],["ph",45,27],["au",43,51],["tw",43,37],["ch",38,43],["nl",37,70],["br",32,44],["ir",28,45],["be",27,51],["eg",26,18],["gr",26,55],["kr",26,60],["pt",26,44],["pl",25,41],["th",25,39],["ru",22,42],["ae",20,18],["sg",18,49],["tr",18,34],["ng",16,26],["pe",15,13],["vn",15,54],["id",13,18],["my",13,22],["at",12,31],["bg",12,16],["dk",12,28],["fi",12,40],["sa",12,15],["ke",11,11],["pk",11,12],["ro",11,29],["ua",11,14],["za",11,17],["cn",10,29],["cz",10,28],["ge",10,8],["mx",10,16],["rs",10,24],["ar",9,18],["co",9,8],["cy",9,15],["ie",9,14],["hu",8,23],["jo",8,7],["se",8,20],["ma",7,18],["sk",7,5],["hk",6,46],["lt",6,8],["me",6,1],["tg",6,10],["bd",5,7],["et",5,3],["hr",5,5],["kh",5,2],["mt",5,1],["tz",5,4],["al",4,6],["am",4,17],["cl",4,15],["ec",4,5],["iq",4,1],["is",4,0],["lu",4,0],["no",4,19],["nz",4,9],["tn",4,8],["ug",4,2],["az",3,11],["cr",3,0],["kz",3,0],["lb",3,8],["uz",3,0],["ve",3,3],["by",2,8],["dz",2,9],["ee",2,0],["kw",2,1],["lk",2,2],["lv",2,3],["mk",2,3],["np",2,2],["pa",2,7],["qa",2,1],["uy",2,4],["bh",1,2],["bj",1,2],["bo",1,2],["cm",1,1],["gt",1,1],["hn",1,0],["md",1,5],["mu",1,2],["mz",1,0],["rw",1,1],["sm",1,0],["so",1,2],["sv",1,1],["tm",1,0],["zm",1,2]]}}};
+const TF_T={
+  he:{h:"מאילו מדינות מגיעה התנועה",site:{en:"האתר באנגלית",he:"האתר בעברית",all:"כל האתר"},per:{ytd:"ינואר–אוקטובר 2026",oct:"אוקטובר 2026"},
+    withIl:"כולל ישראל",noIl:"בלי ישראל",country:"מדינה",clicks:"קליקים",share:"חלק",ch:"מול 2025",tot:"קליקים מגוגל",abroad:"מהתנועה מגיעה מחוץ לישראל",n:"מדינות עם קליקים",
+    more:"הצגת כל המדינות",less:"הצגת 10 המובילות",neu:"חדש",pp:"נק׳",
+    noteAll:"קליקים מחיפוש אורגני בגוגל, לפי Google Search Console. ההשוואה היא לאותה תקופה ב-2025.",
+    notePart:"קליקים מחיפוש אורגני בגוגל, לפי Google Search Console. בחלוקה לפי שפת האתר זמינים רק חלק מהקליקים, ולכן מוצג החלק היחסי של כל מדינה ולא מספר הקליקים. השינוי הוא בנקודות אחוז מול אותה תקופה ב-2025.",
+    noteAi:"הנתון מתייחס לחיפוש בגוגל, ולא לכניסות מתוך מנועי ה-AI."},
+  en:{h:"Traffic by country",site:{en:"English site",he:"Hebrew site",all:"Entire site"},per:{ytd:"January–October 2026",oct:"October 2026"},
+    withIl:"Including Israel",noIl:"Excluding Israel",country:"Country",clicks:"Clicks",share:"Share",ch:"vs. 2025",tot:"Google clicks",abroad:"of traffic comes from outside Israel",n:"countries with clicks",
+    more:"Show all countries",less:"Show top 10",neu:"New",pp:"pp",
+    noteAll:"Organic Google Search clicks, from Google Search Console. Compared with the same period in 2025.",
+    notePart:"Organic Google Search clicks, from Google Search Console. Only part of the clicks can be split by site language, so each country's share is shown rather than click counts. Change is in percentage points vs. the same period in 2025.",
+    noteAi:"This covers Google Search, not visits from AI engines."}};
+const tf={site:"en",per:"ytd",il:true,all:false};
+function tfName(c){ if(c==="ps") return lang==="he"?"הרשות הפלסטינית":"Palestinian Territories";
+  try{ return new Intl.DisplayNames([lang],{type:"region"}).of(c.toUpperCase()); }catch(e){ return c.toUpperCase(); } }
+function renderTraffic(){
+  const el=$("#traffic"); if(!el) return;
+  const t=TF_T[lang], D=TRAFFIC[tf.site][tf.per], full=tf.site==="all";
+  const il=D.rows.find(r=>r[0]==="il")||["il",0,0];
+  const rows=D.rows.filter(r=>tf.il||r[0]!=="il");
+  const T=D.t-(tf.il?0:il[1]), P=D.p-(tf.il?0:il[2]);
+  const pct=(a,b)=>b?a/b*100:0, f1=x=>x.toFixed(1), nf=x=>x.toLocaleString("en-US");
+  const max=Math.max(1,...rows.map(r=>r[1])), shown=tf.all?rows:rows.slice(0,10);
+  const btn=(k,v,on,l)=>`<button class="srcbtn" type="button" data-tf="${k}" data-v="${v}" aria-pressed="${on}">${l}</button>`;
+  const chg=r=>{ if(full){ if(!r[2]) return `<span class="v up">${t.neu}</span>`; const c=Math.round((r[1]-r[2])/r[2]*100); return `<span class="v ${c>0?"up":c<0?"dn2":"z"}">${c>0?"+":""}${c}%</span>`; }
+    const c=+f1(pct(r[1],T)-pct(r[2],P)); return `<span class="v ${c>0?"up":c<0?"dn2":"z"}">${c>0?"+":""}${f1(c===0?0:c)} ${t.pp}</span>`; };
+  el.innerHTML=`<div class="sechead"><h2>${t.h}</h2><span class="line"></span><span class="count">${t.per[tf.per]}</span></div>
+  <div class="card"><div class="tfbar">
+    <div class="tfgrp">${["en","he","all"].map(s=>btn("site",s,tf.site===s,t.site[s])).join("")}</div>
+    <div class="tfgrp">${["ytd","oct"].map(p=>btn("per",p,tf.per===p,t.per[p])).join("")}</div>
+    <div class="tfgrp">${btn("il","1",tf.il,t.withIl)}${btn("il","0",!tf.il,t.noIl)}</div></div>
+   <div class="tfsum">${full?`<div><b>${nf(T)}</b><span>${t.tot}</span></div>`:""}<div><b>${f1(100-pct(il[1],D.t))}%</b><span>${t.abroad}</span></div>${full?`<div><b>${rows.length}</b><span>${t.n}</span></div>`:""}</div>
+   <div class="tfrow hd ${full?"":"nocl"}"><span>${t.country}</span><span></span>${full?`<span class="v">${t.clicks}</span>`:""}<span class="v">${t.share}</span><span class="v">${t.ch}</span></div>
+   ${shown.map(r=>`<div class="tfrow ${full?"":"nocl"}"><span class="n">${esc(tfName(r[0]))}</span><span class="b"><i style="width:${Math.max(1,r[1]/max*100).toFixed(1)}%"></i></span>${full?`<span class="v">${nf(r[1])}</span>`:""}<span class="v">${pct(r[1],T)<0.05?"<0.1":f1(pct(r[1],T))}%</span>${chg(r)}</div>`).join("")}
+   ${rows.length>10?`<button class="srcbtn tfmore" type="button" data-tf="all" data-v="${tf.all?0:1}" aria-pressed="false">${tf.all?t.less:t.more+" ("+rows.length+")"}</button>`:""}
+   <div class="sub" style="margin-top:14px">${full?t.noteAll:t.notePart} ${t.noteAi}</div></div>`;
+}
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-tf]"); if(!b) return; const k=b.dataset.tf,v=b.dataset.v;
+  tf[k]=(k==="il"||k==="all")?v==="1":v; if(k!=="all") tf.all=false; renderTraffic(); });
+
+function render(){ renderMain(); renderTraffic(); }
+function renderMain(){
   const _src0 = DATA.sources[source];
   const totalQ = (_src0 && _src0.tracked && Array.isArray(_src0.clusters)) ? _src0.clusters.reduce((a,c)=>a+c.q.length,0) : (DATA.totalQueries||48);
   const _fill = s => s.replace(/\{brand\}/g, DATA.name[lang]).replace(/\{domain\}/g, DATA.domain).replace(/\{n\}/g, String(totalQ));
@@ -3491,7 +3571,7 @@ function render(){
         <div class="ic"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v6M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
         <h3>${unsupported? esc(t.claudeH) : esc(t.notTrackedH(selMeta?selMeta.label:source))}</h3>
         <p>${unsupported? esc(t.claudeP) : esc(t.notTrackedP)}</p>
-      </div></div>`;
+      </div></div><div id="traffic"></div>`;
     return;
   }
 
@@ -3594,10 +3674,12 @@ function render(){
         </div>`).join("")}</div></details>`;
     }).join("")}</div>
 
+    <div id="traffic"></div>
+
     <div class="sechead"><h2>${t.actionsH}</h2><span class="line"></span><span class="count">${(DATA.actions||[]).length}</span></div>
     <div class="card"><div class="rows">${(DATA.actions&&DATA.actions.length)? DATA.actions.map(a=>`
       <div class="arow"><span class="abolt"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg></span>
-        <span class="atext">${esc(a.task)}</span>
+        <span class="atext">${esc(typeof a.task==="string"?a.task:a.task[lang])}</span>
         ${a.link?`<a class="alink" href="${esc(a.link)}" target="_blank" rel="noopener">${t.fileLink}</a>`:""}</div>`).join("") : `<div class="aempty">${t.noActions}</div>`}</div>
       <div class="sub" style="margin-top:12px">${t.actionsNote}</div></div>
 
@@ -3618,7 +3700,7 @@ function render(){
 $("#langHe").addEventListener("click",()=>{lang="he";render();});
 $("#langEn").addEventListener("click",()=>{lang="en";render();});
 document.addEventListener("click",e=>{
-  const sb=e.target.closest(".srcbtn"); if(sb){ source=sb.dataset.src; render(); return; }
+  const sb=e.target.closest(".srcbtn[data-src]"); if(sb){ source=sb.dataset.src; render(); return; }
   const ic=e.target.closest(".info .i");
   document.querySelectorAll(".info.open").forEach(el=>{ if(!ic || !el.contains(ic)) el.classList.remove("open"); });
   if(ic){ ic.parentElement.classList.toggle("open"); }
